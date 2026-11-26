@@ -14,6 +14,7 @@ Each problem includes the SolidWorks part file (SLDPRT), a neutral STEP file, an
 | 1.1 | Basic Sketch and Extrusion | Easy (CSWA) | 72593 mm³ | [Watch](VIDEO_LINK) | [Download](Problem-1.1) |
 | 1.2 | Basic Sketch and Extrusion (angled face) | Easy (CSWA) | 70039 mm³ | [Watch](VIDEO_LINK) | [Download](Problem-1.2) |
 | 1.3 | Basic Sketch and Extrusion (arm with hub) | Easy (CSWA) | 16268 mm³ | [Watch](VIDEO_LINK) | [Download](Problem-1.3) |
+| 1.4 | Oval flange with hexagonal boss | [LEVEL] (CSWA) | [VOLUME] mm³ | [Watch](VIDEO_LINK) | [Download](Problem-1.4) |
 
 ## Folder structure
 
